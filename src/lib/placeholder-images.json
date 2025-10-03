@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Elegant event setup",
+      "imageUrl": "https://images.unsplash.com/photo-1714583174225-0e0649aca03d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxldmVudCUyMHNldHVwfGVufDB8fHx8MTc1OTQ3MTg3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "event setup"
+    },
+    {
+      "id": "menu-1",
+      "description": "Solomillo Wellington",
+      "imageUrl": "https://images.unsplash.com/photo-1525004647743-da788222f33f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnb3VybWV0JTIwZGlzaHxlbnwwfHx8fDE3NTk0MjY2MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet dish"
+    },
+    {
+      "id": "menu-2",
+      "description": "Tartar de Atún Rojo",
+      "imageUrl": "https://images.unsplash.com/photo-1738612005456-ffd9e91f172a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0dW5hJTIwdGFydGFyfGVufDB8fHx8MTc1OTUzMDA1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tuna tartar"
+    },
+    {
+      "id": "menu-3",
+      "description": "Risotto de Champiñones y Trufa",
+      "imageUrl": "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmlzb3R0byUyMG11c2hyb29tfGVufDB8fHx8MTc1OTUzMDA1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "risotto mushroom"
+    },
+    {
+      "id": "menu-4",
+      "description": "Tarta de Queso Vasca",
+      "imageUrl": "https://images.unsplash.com/photo-1759303380841-55c09244fd2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYXNxdWUlMjBjaGVlc2VjYWtlfGVufDB8fHx8MTc1OTUzMDA1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basque cheesecake"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "TechCorp Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1562783912-21ad31ee2a83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTk1MTk4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Innovate Inc Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1562783912-21ad31ee2a83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTk1MTk4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Solutions Co Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1549924231-f129b911e442?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTk1MTk4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Plated dessert",
+      "imageUrl": "https://images.unsplash.com/photo-1759146048842-743b12d9dfa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwbGF0ZWQlMjBkZXNzZXJ0fGVufDB8fHx8MTc1OTUzMDA1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plated dessert"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Wedding table setup",
+      "imageUrl": "https://images.unsplash.com/photo-1707333514312-39cf7658479c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3ZWRkaW5nJTIwdGFibGV8ZW58MHx8fHwxNzU5NDc2NjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding table"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Corporate event buffet",
+      "imageUrl": "https://images.unsplash.com/photo-1660120447916-123439b05c40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZXZlbnQlMjBidWZmZXR8ZW58MHx8fHwxNzU5NTMwMDUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "event buffet"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Chef plating food",
+      "imageUrl": "https://images.unsplash.com/photo-1548285181-3103ce5d3db2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGVmJTIwcGxhdGluZ3xlbnwwfHx8fDE3NTk0NDE2NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chef plating"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Cocktail party",
+      "imageUrl": "https://images.unsplash.com/photo-1485872299829-c673f5194813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2NrdGFpbCUyMHBhcnR5fGVufDB8fHx8MTc1OTQ2ODM4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cocktail party"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Close up of an appetizer",
+      "imageUrl": "https://images.unsplash.com/photo-1732205995952-3565f5fa95ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcHBldGl6ZXIlMjBmb29kfGVufDB8fHx8MTc1OTUxOTkwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "appetizer food"
+    }
+  ]
 }
