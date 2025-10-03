@@ -50,7 +50,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Gourmet Events. Todos los derechos reservados.</p>
+          <p>Hecha por facundo.canepa.ch@gmail.com</p>
         </div>
       </div>
     </footer>
