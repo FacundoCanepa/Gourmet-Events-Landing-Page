@@ -2,6 +2,7 @@ import { Logo } from '@/components/logo';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu } from 'lucide-react';
+import { CustomButton } from '../ui/custom-button';
 
 const navLinks = [
   { href: '#services', label: 'Servicios' },
@@ -59,9 +60,7 @@ export function Header() {
             </Sheet>
           </div>
 
-          <Button asChild>
-            <a href="#contact">Solicitar Presupuesto</a>
-          </Button>
+          <CustomButton as="a" href="#contact">Solicitar Presupuesto</CustomButton>
         </div>
       </div>
     </header>

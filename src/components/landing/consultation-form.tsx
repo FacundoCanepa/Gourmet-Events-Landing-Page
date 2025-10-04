@@ -21,6 +21,7 @@ import { cn } from '@/lib/utils';
 import { format } from 'date-fns';
 import { es } from 'date-fns/locale';
 import { useToast } from '@/hooks/use-toast';
+import { CustomButton } from '../ui/custom-button';
 
 
 const formSchema = z.object({
@@ -153,7 +154,7 @@ export function ConsultationForm() {
             </FormItem>
           )}
         />
-        <Button type="submit" className="w-full" size="lg">Enviar Consulta</Button>
+        <CustomButton type="submit" className="w-full">Enviar Consulta</CustomButton>
       </form>
     </Form>
   );

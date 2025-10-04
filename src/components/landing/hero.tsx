@@ -1,6 +1,6 @@
 import Image from 'next/image';
-import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { CustomButton } from '../ui/custom-button';
 
 export function Hero() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'hero');
@@ -27,12 +27,8 @@ export function Hero() {
             Menús deliciosos, frescos y personalizados para bodas, eventos corporativos y fiestas privadas.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-            <Button size="lg" asChild>
-              <a href="#contact">Solicitar un Presupuesto</a>
-            </Button>
-            <Button size="lg" variant="secondary" asChild>
-              <a href="#menu">Ver Menú</a>
-            </Button>
+            <CustomButton as="a" href="#contact">Solicitar un Presupuesto</CustomButton>
+            <CustomButton as="a" href="#menu">Ver Menú</CustomButton>
           </div>
         </div>
       </div>
