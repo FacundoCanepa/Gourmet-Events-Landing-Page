@@ -10,8 +10,7 @@ export function CustomButton({ children, as = 'button', className, ...props }: C
   const Comp = as;
   return (
     <Comp className={cn("button", className)} {...props}>
-      <div className="dots_border"></div>
-      <span className="text_button">{children}</span>
+      {children}
     </Comp>
   );
 }
