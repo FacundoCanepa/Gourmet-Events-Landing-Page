@@ -58,12 +58,13 @@ export function Menu() {
                       <span className="title">{item.name}</span>
                       <span className="text mt-2">{item.description}</span>
                     </div>
-                    <div className="bottom mt-4">
-                      <a href="#contact" className="view-more w-full">
-                        <button className="view-more-button w-full">Solicitar</button>
+                  </div>
+                  <div className="bottom">
+                      <a href="#contact" className="view-more">
+                        <span>Solicitar</span>
+                        <ArrowRight className="icon h-4 w-4" />
                       </a>
                     </div>
-                  </div>
                 </div>
               </div>
             );

@@ -217,34 +217,26 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: all 0.2s ease-in-out;
-  }
-
-  .menu-card-v3 .view-more:hover {
-    transform: translate3d(0, 0, 10px) scale(1.05);
-  }
-
-  .menu-card-v3 .view-more .view-more-button {
-    background: none;
-    border: none;
+    gap: 0.5rem;
     color: hsl(var(--primary));
     font-weight: bolder;
     font-size: 14px;
-    padding: 8px 16px;
-    border: 2px solid hsl(var(--primary));
-    border-radius: 99px;
     transition: all 0.3s ease-in-out;
   }
+
+  .menu-card-v3 .view-more .icon {
+    transition: transform 0.3s ease-in-out;
+  }
   
-  .menu-card-v3 .view-more:hover .view-more-button {
-    background: hsl(var(--primary));
-    color: hsl(var(--primary-foreground));
-    box-shadow: 0 0 15px hsla(var(--primary), 0.7);
+  .menu-card-v3 .view-more:hover {
+    transform: translate3d(0, 0, 10px) scale(1.05);
+    color: hsl(var(--accent));
   }
 
-  .menu-card-v3 .bottom .view-more .svg {
-    display: none;
+  .menu-card-v3 .view-more:hover .icon {
+    transform: translateX(5px);
   }
+
 
   .menu-card-v3-parent:hover .menu-card-v3 .logo .circle2 {
     transform: translate3d(0, 0, 60px);
