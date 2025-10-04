@@ -88,8 +88,8 @@
   }
 
   .menu-card-v3-parent {
-    width: 290px;
-    height: 300px;
+    width: 320px;
+    height: 400px;
     perspective: 1000px;
   }
 
@@ -147,24 +147,52 @@
     left: 0;
     right: 0;
     padding: 20px;
-    transform: translate3d(0, 0, 27px);
+    transform: translate3d(0px, 0px, 50px);
     color: hsl(var(--card-foreground));
-    background: linear-gradient(to top, hsla(var(--background), 0.9) 20%, transparent);
+    background: linear-gradient(to top, hsla(var(--background), 1) 40%, transparent);
     border-radius: 0 0 45px 45px;
+    text-shadow: 1px 1px 3px hsla(var(--background), 0.5);
   }
 
   .menu-card-v3 .content .title {
+    position: relative;
     display: block;
     color: hsl(var(--foreground));
     font-weight: 900;
-    font-size: 20px;
+    font-size: 24px;
+    text-shadow: 2px 2px 5px hsla(var(--background), 0.7);
+    overflow: hidden;
   }
+  
+  .menu-card-v3 .content .title::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+      to right,
+      transparent 20%,
+      hsla(var(--primary-foreground), 0.2) 40%,
+      hsla(var(--primary-foreground), 0.2) 60%,
+      transparent 80%
+    );
+    transform: rotate(20deg);
+    animation: shine 4s infinite ease-out;
+  }
+
+  @keyframes shine {
+    0% { transform: translateX(-50%) translateY(-25%) rotate(20deg); }
+    100% { transform: translateX(50%) translateY(25%) rotate(20deg); }
+  }
+
 
   .menu-card-v3 .content .text {
     display: block;
     color: hsl(var(--muted-foreground));
-    font-size: 15px;
-    margin-top: 5px;
+    font-size: 16px;
+    margin-top: 10px;
   }
 
   .menu-card-v3 .bottom {
@@ -177,7 +205,7 @@
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    transform: translate3d(0, 0, 26px);
+    transform: translate3d(0, 0, 52px);
   }
 
   .menu-card-v3 .bottom .view-more {
