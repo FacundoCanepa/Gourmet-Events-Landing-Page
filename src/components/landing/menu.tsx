@@ -53,18 +53,18 @@ export function Menu() {
                       />
                     </div>
                   )}
-                  <div className="content flex flex-col justify-end h-full">
+                  <div className="content">
                     <div>
                       <span className="title">{item.name}</span>
-                      <span className="text mt-2">{item.description}</span>
+                      <span className="text">{item.description}</span>
                     </div>
-                  </div>
-                  <div className="bottom">
+                    <div className="bottom">
                       <a href="#contact" className="view-more">
                         <span>Solicitar</span>
                         <ArrowRight className="icon h-4 w-4" />
                       </a>
                     </div>
+                  </div>
                 </div>
               </div>
             );
