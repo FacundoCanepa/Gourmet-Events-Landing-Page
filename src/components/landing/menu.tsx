@@ -39,26 +39,24 @@ export function Menu() {
           {menuItems.map((item) => {
             const image = PlaceHolderImages.find((img) => img.id === item.id);
             return (
-              <Card key={item.name} className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+              <div key={item.name} className="menu-card">
                 {image && (
-                  <div className="aspect-w-3 aspect-h-2">
+                  <div className="absolute inset-0 z-0">
                     <Image
                       src={image.imageUrl}
                       alt={item.name}
-                      width={600}
-                      height={400}
+                      fill
                       className="object-cover"
                       data-ai-hint={image.imageHint}
                     />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
                   </div>
                 )}
-                <CardHeader>
-                  <CardTitle className="font-headline text-xl">{item.name}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground">{item.description}</p>
-                </CardContent>
-              </Card>
+                <div className="relative z-10 text-white">
+                  <h3 className="font-headline text-xl font-bold">{item.name}</h3>
+                  <p className="text-sm mt-2">{item.description}</p>
+                </div>
+              </div>
             );
           })}
         </div>
