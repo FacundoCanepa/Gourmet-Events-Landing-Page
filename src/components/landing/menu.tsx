@@ -1,29 +1,27 @@
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Button } from '../ui/button';
 import { ArrowRight } from 'lucide-react';
-import { CustomButton } from '../ui/custom-button';
 
 const menuItems = [
   {
     id: 'menu-1',
     name: 'Solomillo Wellington',
-    description: 'Tierno solomillo de ternera envuelto en hojaldre crujiente con paté y duxelles de champiñones.',
+    description: 'Tierno solomillo de ternera envuelto en hojaldre crujiente.',
   },
   {
     id: 'menu-2',
     name: 'Tartar de Atún Rojo',
-    description: 'Atún fresco marinado con aguacate cremoso, salsa de soja y un toque de cítricos vibrantes.',
+    description: 'Atún fresco marinado con aguacate y cítricos vibrantes.',
   },
   {
     id: 'menu-3',
-    name: 'Risotto de Hongos y Trufa',
-    description: 'Cremoso risotto Arborio con una mezcla de hongos silvestres y finalizado con aceite de trufa negra.',
+    name: 'Risotto de Hongos',
+    description: 'Cremoso risotto con hongos silvestres y aceite de trufa.',
   },
   {
     id: 'menu-4',
     name: 'Tarta de Queso Vasca',
-    description: "La famosa tarta de queso 'quemada' con un interior increíblemente cremoso y un exterior caramelizado.",
+    description: 'La famosa tarta de queso con un interior cremoso.',
   },
 ];
 
@@ -37,30 +35,33 @@ export function Menu() {
             Una muestra de nuestros platos más solicitados, elaborados con los mejores ingredientes.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 justify-items-center">
           {menuItems.map((item) => {
             const image = PlaceHolderImages.find((img) => img.id === item.id);
             return (
-              <div key={item.id} className="menu-card-v2">
-                <div className="menu-card-v2__hero">
+              <div key={item.id} className="menu-card-v3-parent">
+                <div className="menu-card-v3">
+                  <div className="glass"></div>
                   {image && (
-                    <Image
-                      src={image.imageUrl}
-                      alt={item.name}
-                      fill
-                      className="object-cover"
-                      data-ai-hint={image.imageHint}
-                    />
+                    <div className="image-container">
+                       <Image
+                        src={image.imageUrl}
+                        alt={item.name}
+                        fill
+                        className="image"
+                        data-ai-hint={image.imageHint}
+                      />
+                    </div>
                   )}
-                </div>
-                <div className="menu-card-v2__content">
-                  <h3 className="menu-card-v2__title">{item.name}</h3>
-                  <p className="menu-card-v2__description">{item.description}</p>
-                  <div className="menu-card-v2__footer">
-                    <CustomButton as="a" href="#contact">
-                      <span>Solicitar</span>
-                      <ArrowRight className="h-4 w-4" />
-                    </CustomButton>
+                  <div className="content">
+                    <span className="title">{item.name}</span>
+                    <span className="text">{item.description}</span>
+                  </div>
+                  <div className="bottom">
+                    <a href="#contact" className="view-more">
+                      <button className="view-more-button">Solicitar</button>
+                      <ArrowRight className="svg" />
+                    </a>
                   </div>
                 </div>
               </div>
