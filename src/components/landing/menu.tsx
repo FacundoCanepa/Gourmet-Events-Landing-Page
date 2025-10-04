@@ -1,6 +1,8 @@
 import Image from 'next/image';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Button } from '../ui/button';
+import { ArrowRight } from 'lucide-react';
+import { CustomButton } from '../ui/custom-button';
 
 const menuItems = [
   {
@@ -39,9 +41,9 @@ export function Menu() {
           {menuItems.map((item) => {
             const image = PlaceHolderImages.find((img) => img.id === item.id);
             return (
-              <div key={item.name} className="menu-card">
-                {image && (
-                  <div className="absolute inset-0 z-0">
+              <div key={item.id} className="menu-card-v2">
+                <div className="menu-card-v2__hero">
+                  {image && (
                     <Image
                       src={image.imageUrl}
                       alt={item.name}
@@ -49,12 +51,17 @@ export function Menu() {
                       className="object-cover"
                       data-ai-hint={image.imageHint}
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+                  )}
+                </div>
+                <div className="menu-card-v2__content">
+                  <h3 className="menu-card-v2__title">{item.name}</h3>
+                  <p className="menu-card-v2__description">{item.description}</p>
+                  <div className="menu-card-v2__footer">
+                    <CustomButton as="a" href="#contact">
+                      <span>Solicitar</span>
+                      <ArrowRight className="h-4 w-4" />
+                    </CustomButton>
                   </div>
-                )}
-                <div className="relative z-10 text-white">
-                  <h3 className="font-headline text-xl font-bold">{item.name}</h3>
-                  <p className="text-sm mt-2">{item.description}</p>
                 </div>
               </div>
             );
