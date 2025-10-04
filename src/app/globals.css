@@ -88,7 +88,7 @@
   }
 
   .menu-card-v3-parent {
-    width: 320px;
+    width: 290px;
     height: 400px;
     perspective: 1000px;
   }
@@ -216,7 +216,7 @@
   }
 
   .menu-card-v3 .bottom .view-more:hover {
-    transform: translate3d(0, 0, 10px);
+    transform: translate3d(0, 0, 10px) scale(1.05);
   }
 
   .menu-card-v3 .bottom .view-more .view-more-button {
@@ -225,6 +225,11 @@
     color: hsl(var(--primary));
     font-weight: bolder;
     font-size: 12px;
+    transition: letter-spacing 0.2s ease-in-out;
+  }
+
+  .menu-card-v3 .bottom .view-more:hover .view-more-button {
+    letter-spacing: 0.5px;
   }
 
   .menu-card-v3 .bottom .view-more .svg {
@@ -232,6 +237,11 @@
     stroke: hsl(var(--primary));
     stroke-width: 3px;
     max-height: 15px;
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .menu-card-v3 .bottom .view-more:hover .svg {
+    transform: translateX(2px);
   }
 
   .menu-card-v3-parent:hover .menu-card-v3 .logo .circle2 {
