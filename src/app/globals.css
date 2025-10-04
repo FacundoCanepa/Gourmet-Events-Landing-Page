@@ -197,7 +197,7 @@
     display: block;
     color: hsl(var(--muted-foreground));
     font-size: 16px;
-    margin-top: 10px;
+    margin-top: 2px;
   }
 
   .menu-card-v3 .bottom {
