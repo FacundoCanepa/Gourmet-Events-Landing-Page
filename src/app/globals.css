@@ -160,7 +160,12 @@
     color: hsl(var(--foreground));
     font-weight: 900;
     font-size: 24px;
-    text-shadow: 2px 2px 5px hsla(var(--background), 0.7);
+    text-shadow: 
+      1px 1px 0px hsla(var(--background), 0.7), 
+      -1px -1px 0px hsla(var(--background), 0.7), 
+      1px -1px 0px hsla(var(--background), 0.7), 
+      -1px 1px 0px hsla(var(--background), 0.7), 
+      2px 2px 5px hsla(var(--background), 0.5);
     overflow: hidden;
   }
   
@@ -208,40 +213,37 @@
     transform: translate3d(0, 0, 52px);
   }
 
-  .menu-card-v3 .bottom .view-more {
+  .menu-card-v3 .view-more {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: center;
     transition: all 0.2s ease-in-out;
   }
 
-  .menu-card-v3 .bottom .view-more:hover {
+  .menu-card-v3 .view-more:hover {
     transform: translate3d(0, 0, 10px) scale(1.05);
   }
 
-  .menu-card-v3 .bottom .view-more .view-more-button {
+  .menu-card-v3 .view-more .view-more-button {
     background: none;
     border: none;
     color: hsl(var(--primary));
     font-weight: bolder;
-    font-size: 12px;
-    transition: letter-spacing 0.2s ease-in-out;
+    font-size: 14px;
+    padding: 8px 16px;
+    border: 2px solid hsl(var(--primary));
+    border-radius: 99px;
+    transition: all 0.3s ease-in-out;
   }
-
-  .menu-card-v3 .bottom .view-more:hover .view-more-button {
-    letter-spacing: 0.5px;
+  
+  .menu-card-v3 .view-more:hover .view-more-button {
+    background: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+    box-shadow: 0 0 15px hsla(var(--primary), 0.7);
   }
 
   .menu-card-v3 .bottom .view-more .svg {
-    fill: none;
-    stroke: hsl(var(--primary));
-    stroke-width: 3px;
-    max-height: 15px;
-    transition: transform 0.2s ease-in-out;
-  }
-
-  .menu-card-v3 .bottom .view-more:hover .svg {
-    transform: translateX(2px);
+    display: none;
   }
 
   .menu-card-v3-parent:hover .menu-card-v3 .logo .circle2 {
